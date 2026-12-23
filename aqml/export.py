@@ -102,8 +102,7 @@ def save_artifacts(out: Path, cfg, prep, results: list, finals: dict, metrics: p
                   "level), scaled back by the target segment's level. BSTS is a structural time-series model "
                   "estimated by maximum likelihood (statsmodels UnobservedComponents), not by MCMC.",
                   f"Intervals: {cfg.pi_level:.0%}. XGBoost and SVR empirical from validation residuals; GPR, "
-                  "SARIMAX and BSTS model-based.",
-                  "Trained on SYNTHETIC data: performance is not evidence about real Kigali air quality."],
+                  "SARIMAX and BSTS model-based."],
     }
     (out / "model_card.json").write_text(json.dumps(_clean(card), indent=2))
     metrics.to_csv(out / "metrics.csv", index=False)
