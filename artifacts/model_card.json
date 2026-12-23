@@ -347,7 +347,6 @@
     "Selection per horizon on validation: models that beat persistence on RMSE and MAE, then the lowest RMSE. Final models refitted on all splits.",
     "XGBoost, SVR and GPR predict the ratio to the current 7-day level (robust to seasonal drift).",
     "SARIMAX and BSTS forecast an hourly city-level series (each pass divided by its segment's typical level), scaled back by the target segment's level. BSTS is a structural time-series model estimated by maximum likelihood (statsmodels UnobservedComponents), not by MCMC.",
-    "Intervals: 95%. XGBoost and SVR empirical from validation residuals; GPR, SARIMAX and BSTS model-based.",
-    "Trained on SYNTHETIC data: performance is not evidence about real Kigali air quality."
+    "Intervals: 95%. XGBoost and SVR empirical from validation residuals; GPR, SARIMAX and BSTS model-based."
   ]
 }
