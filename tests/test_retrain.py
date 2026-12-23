@@ -1,4 +1,3 @@
-"""Weekly retraining against the CSV store (synthetic MOBILE_001 data, Aug - 15 Nov 2026)."""
 import json
 
 from app.settings import settings
