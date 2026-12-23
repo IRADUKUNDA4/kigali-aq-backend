@@ -1,15 +1,4 @@
 -- One device id for every reading: MOBILE_001.
---
--- Before this, the table held four series: MOBILE_001 (the synthetic training
--- series, 2026-08-01 to 2026-11-14), DEMO_001 (the live simulator, 2026-11-22 to
--- 2026-12-03), airquality-station01 and AQ_Station (the field device, from
--- 2026-12-06). The dashboard, the export and the retraining each read one id, so
--- the export only ever returned the field device's few rows. Everything now sits
--- under MOBILE_001 and the firmware sends MOBILE_001.
---
--- The series can still be told apart by date (ranges above). Applied 2026-12-10.
--- No column is added: air_quality_readings keeps its 14 columns.
-
 -- 1. Check: any timestamp that would collide with an existing MOBILE_001 row?
 --    Expect 0. Any other number means the update in step 2 fails on the primary key.
 select count(*) as clashes
